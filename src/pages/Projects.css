@@ -1,0 +1,46 @@
+/* Projects.css */
+
+.projects-page {
+    padding: 40px;
+    background-color: #ffffff;
+    font-family: Consolas, monospace;
+  }
+  
+  .project-container {
+    background-color: #f2f2f2;
+    border-radius: 8px;
+    padding: 20px;
+    border: solid 1px #cac8c8;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+  
+  .project-container img {
+    border-radius: 6px;
+    margin-bottom: 15px;
+  }
+  
+  .project-container h2 {
+    font-size: 28px;
+    margin: 10px 0;
+    color: #333333;
+  }
+  
+  .project-container p {
+    font-size: 16px;
+    color: #555555;
+    margin-bottom: 10px;
+  }
+  
+  .project-container a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #0077cc;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .project-container a:hover {
+    text-decoration: underline;
+  }
+  

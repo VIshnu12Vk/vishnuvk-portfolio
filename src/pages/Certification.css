@@ -1,0 +1,42 @@
+/* Certification.css */
+
+.certification-page {
+    padding: 40px;
+    background-color: #f2f2f2;
+    font-family: Consolas, monospace;
+    text-align: center;
+  }
+  
+  .certification-heading {
+    font-size: 48px;
+    margin-bottom: 40px;
+    color: #333;
+  }
+  
+  .certification-row {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+  
+  .certification-card {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    width: 200px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  }
+  
+  .certification-card img {
+    width: 100%;
+    border-radius: 6px;
+    margin-bottom: 10px;
+  }
+  
+  .certification-card p {
+    font-size: 16px;
+    color: #555;
+    margin: 0;
+  }
+  
